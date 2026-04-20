@@ -1,0 +1,21 @@
+1.Typescript is strongly type, java script is not typed language
+
+js :
+const val=10
+
+typescript :
+const num:number=10
+
+1. auto type conversion is not possible in typescript, whereas auto type conversion 
+possible in js
+
+let val=10;
+val="somoe thing";
+
+let val:number=10;
+val="something"; --> error tyring to convert num to string
+
+additional features like below
+1. interface
+2. access modifiers
+3. meta features -> decorators

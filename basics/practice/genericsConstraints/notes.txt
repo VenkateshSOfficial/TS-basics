@@ -1,0 +1,30 @@
+ In TypeScript, generic constraints are used to limit the types that can be passed to a generic type parameter. 
+ This ensures type safety and allows you to use certain properties or methods on the generic type.
+ Here’s an overview of the main types of constraints you can use with generics in TypeScript classes:
+
+ 1. Extends constraint (Interface or class constriant)
+ 2. Union type constraint
+ 3. keyof constraint
+ 4. default type
+
+ example :
+ ============
+    class Box<T = string> {
+  value: T;
+  constructor(value: T) {
+    this.value = value;
+  }
+}
+ 5. multiple constraints (interscetion types)
+example :
+ =============
+ interface HasName { name: string; }
+interface HasAge { age: number; }
+
+class PersonBox<T extends HasName & HasAge> {
+  person: T;
+  constructor(person: T) {
+    this.person = person;
+  }
+}
+
